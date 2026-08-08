@@ -1,7 +1,3 @@
-Here is the fully revised **Day 1** plan with **all AI prompts provided in both English and Spanish**, ensuring a smooth bilingual learning experience.
-
----
-
 # Day 1 / Día 1: Welcome to Computer Science & The Power of Abstraction / Bienvenidos a la Ciencia de la Computación y el Poder de la Abstracción
 
 ---
